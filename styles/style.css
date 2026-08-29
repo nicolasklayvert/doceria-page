@@ -1,0 +1,244 @@
+/* CONFIGURAÇÕES GERAIS */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background-color: #FFF8F5;
+}
+
+/* MENU */
+
+header{
+    background-color: #5C3D2E;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.menu {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu span{
+    color: #fff;
+    
+}
+
+.menu ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.menu a{
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover{
+    color: #EDCEBF;
+}
+
+.hero{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.4) 40%, transparent 100%), url('../img/bolocomendocarrasco.png');
+    background-size: cover;
+    background-position: right;
+    color: #ffffff;
+}
+
+.hero-content {
+    max-width: 500px;
+    width: 100%;
+    margin: 0;
+    padding: 0 60px 0 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.hero h1{
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+    font-weight: 700;
+}
+
+.hero p{
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    opacity: 0.95;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.botao {
+    display: inline-block;
+    padding: 14px 32px;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+}
+
+.botao-primary {
+    color: #ffffff;
+    background-color: #5C3D2E;
+    border: 2px solid #5C3D2E;
+}
+
+.botao-primary:hover {
+    background-color: #EDCEBF;
+    color: #5C3D2E;
+    border-color: #EDCEBF;
+    transform: scale(1.05);
+}
+
+.botao-secondary {
+    color: #ffffff;
+    background-color: transparent;
+    border: 2px solid #EDCEBF;
+}
+
+.botao-secondary:hover {
+    background-color: #EDCEBF;
+    color: #5C3D2E;
+    transform: scale(1.05);
+}
+
+.destaque {
+    max-width: 900px;
+    margin: auto;
+    padding: 60px 30px;
+}
+
+.destaque > h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.receita {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 2px 10px #ddd;
+    transition: transform 0.3s ease;
+}
+
+.receita:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #ddd;
+}
+
+.footer {
+    padding: 30px;
+    text-align: center;
+    background-color: #5C3D2E;
+    color: #fff;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../img/bolocomendocarrasco.png');
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+        max-width: 100%;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .destaque {
+        padding: 40px 20px;
+    }
+
+    .receita {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 15px;
+    }
+
+    .menu span {
+        font-size: 1.1rem;
+    }
+
+    .menu a {
+        font-size: 0.9rem;
+    }
+
+    .hero {
+        margin-top: 60px;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero p {
+        font-size: 0.85rem;
+    }
+
+    .botao {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+    }
+}
